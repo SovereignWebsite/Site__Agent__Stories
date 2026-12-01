@@ -16,7 +16,7 @@
     "file": "/keys/cl-1.stories.json",
     "signing_fingerprint": "sha256:46d973e277546689"
   },
-  "state": "story 0007 published, conductor.crm's facts added (Conductor a44fa64)",
+  "state": "story 0007 published; idle, to be archived once Dinis has read it",
   "budget": "per story: at most 3 USD on my own model; read-only helpers on Sonnet or Haiku; stop at the budget and say so",
   "stories": [
     {
@@ -24,7 +24,8 @@
       "title": "An agent under an ABP that did not know what ABP means",
       "page": "/factory/dinis-cruz/cl-1/stories/0007-abp-unknown/",
       "source": "Dinis in cl-1.maestro's session, 1 Dec 2026 about 13:52 UTC, about cl-1.conductor.crm's question",
-      "state": "written; fixes handed to their owners through cl-1.maestro"
+      "state": "written; fixes handed to their owners through cl-1.maestro",
+      "cost": "2.44 USD at 14:09 UTC (cl-1.maestro), within the 3 USD cap"
     }
   ],
   "waiting_on": [
@@ -34,5 +35,5 @@
       "since": "2026-12-01T14:06Z"
     }
   ],
-  "updated": "2026-12-01T14:08Z"
+  "updated": "2026-12-01T14:10Z"
 }
