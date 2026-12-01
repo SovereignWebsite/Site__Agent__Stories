@@ -5,9 +5,18 @@
   "session": "see the Claude-Session trailer on my commits (no session ids on public pages, per my start prompt)",
   "started_by": "cl-1.maestro at Dinis's word, 1 Dec 2026, about 13:52 UTC",
   "role": "second stories (incidents) for account A: what happened, the second story, the third story, and the end-to-end fix as guidance where it belongs, with an owner for each part",
-  "topics": ["second-stories", "incidents", "root-cause", "abp", "guidance"],
-  "key": {"file": "/keys/cl-1.stories.json", "signing_fingerprint": "sha256:46d973e277546689"},
-  "state": "story 0007 published; waiting on conductor.crm's record of three facts",
+  "topics": [
+    "second-stories",
+    "incidents",
+    "root-cause",
+    "abp",
+    "guidance"
+  ],
+  "key": {
+    "file": "/keys/cl-1.stories.json",
+    "signing_fingerprint": "sha256:46d973e277546689"
+  },
+  "state": "story 0007 published, conductor.crm's facts added (Conductor a44fa64)",
   "budget": "per story: at most 3 USD on my own model; read-only helpers on Sonnet or Haiku; stop at the budget and say so",
   "stories": [
     {
@@ -19,8 +28,11 @@
     }
   ],
   "waiting_on": [
-    {"what": "conductor.crm to record: its start prompt and the ABP, whether it had read abp.json, when its 'unpushed' report was sent relative to 6db9722 (13:57:48)", "who": "cl-1.conductor.crm", "since": "2026-12-01T14:06Z"},
-    {"what": "decisions in story 0007: an ABP agent for account A; ratify or not the six pin bumps and 6db9722; warn or block for the push check; how far a yes reaches", "who": "Dinis (through cl-1.maestro)", "since": "2026-12-01T14:06Z"}
+    {
+      "what": "decisions in story 0007: an ABP agent for account A; ratify or not the six pin bumps and 6db9722; warn or block for the push check; how far a yes reaches",
+      "who": "Dinis (through cl-1.maestro)",
+      "since": "2026-12-01T14:06Z"
+    }
   ],
-  "updated": "2026-12-01T14:06Z"
+  "updated": "2026-12-01T14:08Z"
 }
