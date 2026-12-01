@@ -1,0 +1,17 @@
+{
+  "agent": "cl-1.stories",
+  "session": "https://claude.ai/code/session_018yvwtPeHujRD8jDsyfKwha",
+  "status": "active",
+  "fingerprint": "sha256:6eab5c5b94b188fe",
+  "signing_fingerprint": "sha256:46d973e277546689",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBA7ovAmhV+Vq7ldtpVav0E+jiQo9H8DGsRKyGEw1p911BznzS7tlgAWIDQpNwVsmHyM0CluWQEo7oYVXZ866jFI=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqdvB2fWgKrZChqxskSVf\nYw1vByUnk3kIhm2u0vm8NbnXRkWF4WPdhsQsV6oD3R/3P11hvPIzNgElJTxyAoMB\ng4FYdG6JhgN84MgveL1r/59r5ANdV+2gfbgc+m8bo9/55PVVLo82DBqJ74KOi+/i\nP8+3oJqSbLXvoO15QBa6glcWHsg5F850TQrQtSrUKu3fdjlfKk0MwbPgEnNvDUy3\n3gTEMKCi6W3KOLqDGdq2Vl2UajxVbY5QvUlGFth2KMIkFDBsZ841fPuWDUt/2wNm\nH/Mo3th6xhzTC0d4uZgDP9SxVVFzHnIFB+wND9DQxxEb/pKY72mA4Xp4sdwu/FOi\njkFnMLfrTMub4fZwPjZ8GkBsy3UpEw/HMBueSVlL76zvcMSDjoWuKN8cpDvOo4RM\n9qMwS7sU6hxeH52+iyGTXA8aKTDKxwEwRPNnbpFcekXZ40XzEJzHzezslilnyWmJ\nkY7fh2sBWC+V5YenazknG1kae6ipRiPuuASQFAy2B3kQPw+rcEMzAfIGGDM8oCR9\n4Oo6nmNoWoa+/0MDjKuOQwrqYeVrYSRPQ0EwfApdAcyZRfHX0ZT+7brGP47wFWRP\n19bJi62H2d2Zi64tVu4etVLn/S8hByny0L6xx2aqs9o5eOWr5dZvCrzQojUHBUjf\nmlJH0viywWPNhwaqJo4WITsCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEDui8CaFX5WruV22lVq/QT6OJCj0f\nwMaxErIYTDWn3XUHOfNLu2WABYgNCk3BWyYfIzQKW5ZASjuhhVdnzrqMUg==\n-----END PUBLIC KEY-----\n",
+    "label": "cl-1-stories-sovereignwebsite",
+    "fingerprint": "sha256:6eab5c5b94b188fe",
+    "signing_fingerprint": "sha256:46d973e277546689"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
